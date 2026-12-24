@@ -25,3 +25,5 @@ int main(void) {
     printf("Result: %d failure(s)\n", failures);
     return failures == 0 ? 0 : 1;
 }
+expect_status("oxygen boundary 19", 19, 42, MISSION_GO);
+expect_status("oxygen boundary 25", 25, 42, MISSION_GO);
